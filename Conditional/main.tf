@@ -13,6 +13,7 @@ provider "azurerm" {
   alias = "VSCodeProfessional"
 }
 
+# Input variável do tipo lista com endereços IP para a VNet
 variable "vnet-ips" {
   type    = list(any)
   default = ["192.168.0.0/16"]
