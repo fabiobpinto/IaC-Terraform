@@ -114,7 +114,7 @@ Terraform Cloud é uma plataforma SaaS (Software as a Service) que oferece uma 
 
 ### Terraform Enterprise
 
-Terraform Enterprise é a versão on-premises do Terraform Cloud, oferecendo funcionalidades adicionais e maior controle para grandes organizações. Algumas das principais funcionalidades incluem:
+***Terraform Enterprise*** é a versão on-premises do Terraform Cloud, oferecendo funcionalidades adicionais e maior controle para grandes organizações. Algumas das principais funcionalidades incluem:
 
 - **Segurança Avançada**: Oferece controle de acesso granular, autenticação e autorização avançadas.
 - **Escalabilidade**: Suporta grandes volumes de execuções e múltiplos workspaces.
