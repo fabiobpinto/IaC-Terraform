@@ -105,22 +105,22 @@ Esses itens e produtos ajudam a tornar o Terraform uma ferramenta poderosa e fle
 
 Terraform Cloud é uma plataforma SaaS (Software as a Service) que oferece uma maneira gerenciada de usar o Terraform. Algumas das principais funcionalidades incluem:
 
-- *Gerenciamento de Estado Remoto*: Armazena o estado do Terraform de forma segura e centralizada.
-- *Colaboração*: Permite que equipes colaborem em configurações de infraestrutura, com controle de acesso e histórico de mudanças.
-- *Execuções Automatizadas*: Suporta execuções automáticas de planos e aplicações de infraestrutura.
-- *Integração com VCS*: Integra-se com sistemas de controle de versão (como GitHub, GitLab, Bitbucket) para automação de fluxos de trabalho.
-- *Notificações e Webhooks*: Envia notificações e integra-se com outras ferramentas através de webhooks.
-- *Políticas como Código*: Utiliza o Sentinel para definir políticas de segurança e conformidade que são aplicadas durante as execuções.
+- **Gerenciamento de Estado Remoto**: Armazena o estado do Terraform de forma segura e centralizada.
+- **Colaboração**: Permite que equipes colaborem em configurações de infraestrutura, com controle de acesso e histórico de mudanças.
+- **Execuções Automatizadas**: Suporta execuções automáticas de planos e aplicações de infraestrutura.
+- **Integração com VCS**: Integra-se com sistemas de controle de versão (como GitHub, GitLab, Bitbucket) para automação de fluxos de trabalho.
+- **Notificações e Webhooks**: Envia notificações e integra-se com outras ferramentas através de webhooks.
+- **Políticas como Código**: Utiliza o Sentinel para definir políticas de segurança e conformidade que são aplicadas durante as execuções.
 
 ### Terraform Enterprise
 
 Terraform Enterprise é a versão on-premises do Terraform Cloud, oferecendo funcionalidades adicionais e maior controle para grandes organizações. Algumas das principais funcionalidades incluem:
 
-- *Segurança Avançada*: Oferece controle de acesso granular, autenticação e autorização avançadas.
-- *Escalabilidade*: Suporta grandes volumes de execuções e múltiplos workspaces.
-- *Integração com Ferramentas Corporativas*: Integra-se com ferramentas de CI/CD, sistemas de gerenciamento de identidade e outras soluções corporativas.
-- *Suporte e SLA*: Inclui suporte técnico da HashiCorp e acordos de nível de serviço (SLA) para garantir alta disponibilidade e desempenho.
-- *Auditoria e Conformidade*: Fornece logs detalhados e trilhas de auditoria para conformidade regulatória.
+- **Segurança Avançada**: Oferece controle de acesso granular, autenticação e autorização avançadas.
+- **Escalabilidade**: Suporta grandes volumes de execuções e múltiplos workspaces.
+- **Integração com Ferramentas Corporativas**: Integra-se com ferramentas de CI/CD, sistemas de gerenciamento de identidade e outras soluções corporativas.
+- **Suporte e SLA**: Inclui suporte técnico da HashiCorp e acordos de nível de serviço (SLA) para garantir alta disponibilidade e desempenho.
+- **Auditoria e Conformidade**: Fornece logs detalhados e trilhas de auditoria para conformidade regulatória.
 
 Essas plataformas são projetadas para facilitar a adoção do Terraform em ambientes corporativos, oferecendo recursos adicionais para segurança, colaboração e automação.
 
